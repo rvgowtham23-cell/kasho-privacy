@@ -35,19 +35,19 @@
 <h2>Other permissions</h2>
 <ul>
 <li><strong>Notifications:</strong> to show reminders you switch on.</li>
-<li><strong>Fingerprint, face or screen lock:</strong> to open the app if you turn on Lock Kasho, and to confirm it's you before you back up, restore or see your recovery password. Android does the check; Kasho only learns whether it succeeded and never receives your biometric data.</li>
+<li><strong>Fingerprint, face or screen lock:</strong> to open the app if you turn on Lock Kasho, and to confirm it's you before you back up, restore, see your recovery key or change your backup PIN. Android does the check; Kasho only learns whether it succeeded and never receives your biometric data.</li>
 <li><strong>Vibration, and starting after a restart:</strong> for touch feedback and to keep reminders working.</li>
 </ul>
 <p>Kasho also uses the phone's motion sensor for a visual effect. Motion readings are not stored.</p>
 <h2>Sharing</h2>
 <p>Kasho does not share your data with anyone. A file leaves the app only when you choose it:</p>
 <ul>
-<li><strong>Backup:</strong> an encrypted file, protected by your password, saved where you choose.</li>
+<li><strong>Backup:</strong> an encrypted file saved where you choose. It is locked by a random key saved in your Google Password Manager. Kasho also asks for your 6-digit PIN before restoring; this is a check inside the app and does not encrypt the file, so anyone with both the file and the key can read it. If your phone cannot save the key (for example, without Google), or you decline, a password you choose locks the file instead.</li>
 <li><strong>Export:</strong> a spreadsheet file (CSV) of your payments, saved where you choose. This file is <strong>not encrypted</strong>.</li>
 </ul>
-<p>If you save these to a cloud drive or send them to someone, that service's or person's handling applies. Keep your password safe: we cannot recover it.</p>
+<p>If you save these to a cloud drive or send them to someone, that service's or person's handling applies. Only the random backup key goes to your Google account; Kasho never sends your money information to Google. You can also keep a copy of the recovery key (Settings → Backup PIN → Advanced). If you lose access to the key and have no copy, or forget your chosen password, the backup cannot be opened: we cannot recover it.</p>
 <h2>Keeping and deleting your data</h2>
-<p>Your data stays until you delete it. You can erase all of it inside the app, clear the app's data in Android settings, or uninstall the app. Files you saved yourself (backups and exports) stay until you delete them. Android's automatic cloud backup is switched off for Kasho.</p>
+<p>Your data stays until you delete it. You can erase all of it inside the app, clear the app's data in Android settings, or uninstall the app. Files you saved yourself (backups and exports) stay until you delete them, and the backup key stays in Google Password Manager until you delete it there. Android's automatic cloud backup is switched off for Kasho.</p>
 <h2>Children</h2>
 <p>Kasho is meant for people aged 18 and over.</p>
 <h2>Google Play</h2>
